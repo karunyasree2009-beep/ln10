@@ -1,0 +1,42 @@
+body {
+     font-family:Verdana, Geneva, Tahoma, sans-serif
+     background-color: bisque;
+     color:rgb(165, 42, 124);
+}
+h2 {
+    color: rgb(1, 6, 73);
+}
+a {
+    color:darkolivegreen;
+    text-decoration: line-through;
+}
+a:hover {
+    color:rgb(10, 141, 97)
+}
+ul>li {
+    font-weight: bolder;
+}
+h2 + p {
+    background-color: rgb(155, 209, 92);
+    padding: 10px;
+    border-radius: 5px;
+}
+ ul li:hover {
+    color: magenta;
+ }
+ul li:nth-child {
+    background-color: mediumslateblue;
+}
+p:not(:first-of-type) {
+    text-decoration:underline;
+}
+ul li::before {
+    content:none;
+}
+a::after {
+    content: none;
+}
+p::first-letter{
+    font-size: 220%;
+    color:deeppink
+}
